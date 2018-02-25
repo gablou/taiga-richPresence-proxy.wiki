@@ -7,4 +7,4 @@ To use this small app:
 - watch an anime 😄 
 
 going further:
-- custom discord app
+- [custom discord app](https://github.com/gablou/taiga-richPresence-proxy/wiki/custom-discord-app)
