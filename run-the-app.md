@@ -1,0 +1,1 @@
+open a terminal in the containing folder and run : `node .\index.js` 
