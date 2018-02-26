@@ -4,7 +4,7 @@ By creating a custom app on discord you can customize the sharing for a particul
 - First create an app on discord https://discordapp.com/developers/applications/me
 - Add a large asset name default.
 
-![https://raw.githubusercontent.com/gablou/taiga-richPresence-proxy/master/doc/assets.png](asset)
+![asset](https://raw.githubusercontent.com/gablou/taiga-richPresence-proxy/master/doc/assets.png)
 - In rpc.js change the appId string present on the first line with your own.
 
 ![appId](https://raw.githubusercontent.com/gablou/taiga-richPresence-proxy/master/doc/appId.png)
